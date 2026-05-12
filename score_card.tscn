@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cruvwbde3jlw3"]
+
+[ext_resource type="Script" uid="uid://bbku557i6rxst" path="res://score_card.gd" id="1_fe6rw"]
+
+[node name="ScoreCard" type="Control" unique_id=1456705191]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fe6rw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=265701442]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 150.0
+offset_right = 800.0
+offset_bottom = 550.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=33628080]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Evaluación del turno"
+
+[node name="ResolvedLabel" type="Label" parent="VBoxContainer" unique_id=1671489504]
+layout_mode = 2
+text = "Resueltas: 0"
+
+[node name="ComplaintsLabel" type="Label" parent="VBoxContainer" unique_id=2123124790]
+layout_mode = 2
+text = "Reclamos: 0"
+
+[node name="MessageLabel" type="Label" parent="VBoxContainer" unique_id=1684017227]
+layout_mode = 2
+
+[node name="RetryBtn" type="Button" parent="VBoxContainer" unique_id=171424242]
+layout_mode = 2
+text = "Nuevo turno"

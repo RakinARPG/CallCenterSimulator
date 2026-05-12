@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://jr6oj38klmxd"]
+
+[ext_resource type="Script" uid="uid://b6wlo826remo7" path="res://call_manager.gd" id="1_a31ng"]
+
+[node name="CallScreen" type="Node2D" unique_id=2104597971]
+
+[node name="DeskBG" type="ColorRect" parent="." unique_id=799127883]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.06, 0.06, 0.06, 1)
+
+[node name="PCScreen" type="ColorRect" parent="." unique_id=121300689]
+custom_minimum_size = Vector2(700, 400)
+offset_left = 224.0
+offset_top = 124.0
+offset_right = 924.0
+offset_bottom = 524.0
+color = Color(0.09712485, 0.14124367, 0.49337423, 1)
+
+[node name="ClientContext" type="RichTextLabel" parent="PCScreen" unique_id=979356623]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 680.0
+offset_bottom = 220.0
+bbcode_enabled = true
+
+[node name="HangUpBtn" type="Button" parent="PCScreen" unique_id=1813049310]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 340.0
+offset_right = 420.0
+offset_bottom = 384.0
+text = "Colgar"
+
+[node name="CallManager" type="Node" parent="." unique_id=671269011]
+script = ExtResource("1_a31ng")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1507623178]
+
+[node name="PatienceBar" type="ProgressBar" parent="HUD" unique_id=1994670034]
+offset_left = 376.0
+offset_top = 10.0
+offset_right = 776.0
+offset_bottom = 34.0
+value = 100.0
+show_percentage = false
+
+[node name="PatienceLabel" type="Label" parent="HUD" unique_id=835117114]
+offset_left = 376.0
+offset_top = 36.0
+offset_right = 519.0
+offset_bottom = 59.0
+theme_override_font_sizes/font_size = 12
+text = "Pacience del client"
+
+[node name="CallNumberLabel" type="Label" parent="HUD" unique_id=1686810178]
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 115.0
+offset_bottom = 33.0
+text = "Llamada 1/8"
+
+[node name="ClientNameLabel" type="Label" parent="HUD" unique_id=1410768937]
+offset_left = 20.0
+offset_top = 36.0
+offset_right = 99.0
+offset_bottom = 59.0
+text = "Cliente: ---"
+
+[node name="StatusLabel" type="Label" parent="HUD" unique_id=1961799802]
+offset_left = 20.0
+offset_top = 608.0
+offset_right = 182.0
+offset_bottom = 631.0
+text = "Esperando llamada..."
